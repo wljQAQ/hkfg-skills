@@ -9,19 +9,19 @@ Personal agent skills for product and engineering workflows.
 Install `grill-feature` globally for Codex with the open `skills` CLI:
 
 ```sh
-npx skills add huakaifugui/hkfg-skills --skill grill-feature -g -a codex
+npx skills add wljQAQ/hkfg-skills --skill grill-feature -g -a codex
 ```
 
 Or let the CLI prompt for target agents and scope:
 
 ```sh
-npx skills add huakaifugui/hkfg-skills --skill grill-feature
+npx skills add wljQAQ/hkfg-skills --skill grill-feature
 ```
 
 You can also install it directly from the skill folder:
 
 ```sh
-npx skills add https://github.com/huakaifugui/hkfg-skills/tree/main/skills/grill-feature -g -a codex
+npx skills add https://github.com/wljQAQ/hkfg-skills/tree/main/skills/grill-feature -g -a codex
 ```
 
 For Codex, restart the agent after installation so the new skill metadata is loaded.
