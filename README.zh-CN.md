@@ -9,19 +9,19 @@
 使用开放的 `skills` CLI，将 `grill-feature` 全局安装到 Codex：
 
 ```sh
-npx skills add wljQAQ/hkfg-skills --skill grill-feature -g -a codex
+npx skills add https://github.com/wljQAQ/hkfg-skills --skill grill-feature -g -a codex
 ```
 
 也可以让 CLI 交互式选择目标 Agent 和安装范围：
 
 ```sh
-npx skills add wljQAQ/hkfg-skills --skill grill-feature
+npx skills add https://github.com/wljQAQ/hkfg-skills --skill grill-feature
 ```
 
 或者直接从 skill 目录安装：
 
 ```sh
-npx skills add https://github.com/wljQAQ/hkfg-skills/tree/main/skills/grill-feature -g -a codex
+npx skills add https://github.com/wljQAQ/hkfg-skills/tree/master/skills/grill-feature -g -a codex
 ```
 
 Codex 安装完成后，需要重启 Agent，新的 skill 元信息才会被加载。
